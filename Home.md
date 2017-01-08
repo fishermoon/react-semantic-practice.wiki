@@ -13,6 +13,7 @@ I was copied directory for github initializing. than occurred error as like:
 I don't know that why occur a error suddenly?, but i know a reason. it is necessary a babel loader for es2015.
 I used a react-hot moudle already. So i fixed as like:
 ([reference](http://stackoverflow.com/questions/33460420/babel-loader-jsx-syntaxerror-unexpected-token))
+
 webpack.config.js
 ````
   module: {
