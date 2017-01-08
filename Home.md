@@ -33,4 +33,4 @@ webpack.config.js
 
 # React-Router
 I wanted to add to react-router as like [this](https://www.tutorialspoint.com/reactjs/reactjs_router.htm)
-But it is not clearly description. Only one default export allowed per module. So we need to create a files per export default class.
+But it is not clearly description. I try to explain that only one default export allowed per module. So we need to create a files per export default class.
