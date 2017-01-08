@@ -1,19 +1,20 @@
 # Welcome to the react-semantic-practice wiki!
 ## 170108
-project was added semantic-ui-react module using [usage](http://react.semantic-ui.com/usage)
-
-> npm install --save semantic-ui-react
+project was added semantic-ui-react module using [semantic-ui's usage](http://react.semantic-ui.com/usage)
+> $ npm install --save semantic-ui-react
 
 > $ npm install semantic-ui-css --save
 
 > $ npm install semantic-ui --save-dev
 
 I was copied directory for github initializing. than occurred error as like:
-"Module build failed: SyntaxError: Unexpected token (5:16)"
+> "Module build failed: SyntaxError: Unexpected token (5:16)"
+
 I don't know that why occur a error suddenly?, but i know a reason. it is necessary a babel loader for es2015.
 I used a react-hot moudle already. So i fixed as like:
-([reference](http://stackoverflow.com/questions/33460420/babel-loader-jsx-syntaxerror-unexpected-token)
-`
+([reference](http://stackoverflow.com/questions/33460420/babel-loader-jsx-syntaxerror-unexpected-token))
+webpack.config.js
+````
   module: {
     loaders: [{
       test: /\.(js|jsx)$/,
@@ -26,4 +27,4 @@ I used a react-hot moudle already. So i fixed as like:
     },
     ]
   }
-`
+````
