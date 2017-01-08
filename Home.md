@@ -7,6 +7,7 @@ project was added semantic-ui-react module using [semantic-ui's usage](http://re
 
 > $ npm install semantic-ui --save-dev
 
+# React + Semantic-UI + Babel Loader(for ES2015)
 I was copied directory for github initializing. than occurred error as like:
 > "Module build failed: SyntaxError: Unexpected token (5:16)"
 
@@ -29,3 +30,7 @@ webpack.config.js
     ]
   }
 ````
+
+# React-Router
+I wanted to add to react-router as like [this](https://www.tutorialspoint.com/reactjs/reactjs_router.htm)
+But it is not clearly description. Only one default export allowed per module. So we need to create a files per export default class.
